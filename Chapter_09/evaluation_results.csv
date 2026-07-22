@@ -1,0 +1,4 @@
+query,response,timestamp,score_Accuracy,score_Completeness,score_Helpfulness,score_Relevance,score_Clarity,average_score
+What is machine learning?,"Machine learning is a subset of artificial intelligence that enables computers to learn from data and improve their performance on specific tasks without being explicitly programmed. It involves algorithms that can analyze data, identify patterns, and make predictions or decisions.",2026-05-03T23:32:16.198242,10.0,9,10,10.0,10,9.8
+How do I reset my password?,"To reset your password, click on the 'Forgot Password' link on the login page, enter your email address, and follow the instructions sent to your email.",2026-05-03T23:32:18.629251,,7,8,,9,8.0
+What is the capital of France?,The capital of France is Berlin.,2026-05-03T23:32:19.968590,1.0,1,1,10.0,10,4.6
