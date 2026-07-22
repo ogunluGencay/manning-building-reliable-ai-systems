@@ -4,7 +4,6 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![OpenAI](https://img.shields.io/badge/OpenAI-API-412991?logo=openai&logoColor=white)](https://openai.com/)
 [![LangChain](https://img.shields.io/badge/LangChain-Framework-1C3C3C)](https://www.langchain.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 > Companion code for the Manning book **Building Reliable AI Systems** by Rusheel Shahani.
 
@@ -100,7 +99,7 @@ manning_building_reliable_ai_systems/
 
 | Technology | Usage |
 |-----------|-------|
-| **OpenAI API** | GPT-4.1-mini, fine-tuning, embeddings |
+| **OpenAI API** | Fine-tuning, embeddings |
 | **Anthropic API** | Claude integration |
 | **LangChain / LangGraph** | RAG pipelines, agent orchestration |
 | **FAISS** | Vector similarity search |
@@ -109,12 +108,6 @@ manning_building_reliable_ai_systems/
 | **QLoRA / PEFT** | Parameter-efficient fine-tuning |
 | **Arize Phoenix** | LLM observability |
 | **RAGAS** | RAG evaluation framework |
-
----
-
-## 📝 License
-
-This project is licensed under the MIT License. See the book for full context and explanations accompanying each code listing.
 
 ---
 
