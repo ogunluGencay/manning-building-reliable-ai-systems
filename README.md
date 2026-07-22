@@ -38,8 +38,8 @@ This repository contains all the source code, data files, and example listings r
 
 ```bash
 # Clone the repository
-git clone https://github.com/rusheel/manning_building_reliable_ai_systems.git
-cd manning_building_reliable_ai_systems
+git clone https://github.com/rusheel/manning-building-reliable-ai-systems.git
+cd manning-building-reliable-ai-systems
 
 # (Recommended) Create a virtual environment
 python -m venv venv
